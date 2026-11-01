@@ -3,7 +3,7 @@ title: Aiguilles de Brume
 aliases:
   - Nebulcaus
 localisation:
-  - "[[../../../lore/geographie/verteris|Verteris]]"
+  - "[[../verteris.md|Verteris]]"
   - "[[./carcelie|Carcelie]]"
 tags:
   - lieu
@@ -13,4 +13,4 @@ tags:
 
 # Aiguilles de Brume
 
-Les Aiguilles de Brume, également appelé Nebulacus dans la langue régionale, est un massif montagneux situé dans le royaume de [Carcelie](./carcelie.md), au sud de [Verteris](../../../lore/geographie/verteris.md).
+Les Aiguilles de Brume, également appelé Nebulacus dans la langue régionale, est un massif montagneux situé dans le royaume de [Carcelie](./carcelie.md), au sud de [Verteris](../verteris.md).

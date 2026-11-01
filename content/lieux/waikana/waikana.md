@@ -1,6 +1,8 @@
 ---
 title: Waikana
 aliases: ["Région de l'Eau"]
+description: Région chaude et humide au sud d'Asema, accueillant de larges jungles tropicales et de vastes archipels.
+tags: [lieu, region, waikana]
 ---
 
 # Waikana

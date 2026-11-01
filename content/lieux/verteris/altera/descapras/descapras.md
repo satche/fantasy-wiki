@@ -3,7 +3,7 @@ title: Descapras
 description: Village rural issu du royaume d'Altera
 image: "[[descapras-illustration.jpg]]"
 localisation:
-  - "[[../../../../lore/geographie/verteris|Verteris]]"
+  - "[[../../verteris.md|Verteris]]"
   - "[[../altera|Altera]]"
 tags:
   - lieu
@@ -13,7 +13,7 @@ tags:
 
 # Descapras
 
-<abbr title="Dix Chèvres">Descapras</abbr> est un petit village situé dans la province d'Aclive, dans le royaume d'[Altera](../altera.md) à [Verteris](../../../../lore/geographie/verteris.md).
+<abbr title="Dix Chèvres">Descapras</abbr> est un petit village situé dans la province d'Aclive, dans le royaume d'[Altera](../altera.md) à [Verteris](../../verteris.md).
 
 ![](../acerflot/acerflot-illustration.png)
 

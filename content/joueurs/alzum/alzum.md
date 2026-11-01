@@ -76,7 +76,7 @@ type: Creature
 
 # Alzum
 
-Alzum Al-Musafir Zar-Jad est un grand orc **Naas-Al-Kharash**, fier habitant d'[Al-Zujahr](../../lieux/nassahr/balasham/al-zujahr.md), cité-sanctuaire du [Nassahr](../../lore/geographie/nassahr.md).
+Alzum Al-Musafir Zar-Jad est un grand orc **Naas-Al-Kharash**, fier habitant d'[Al-Zujahr](../../lieux/nassahr/balasham/al-zujahr.md), cité-sanctuaire du [Nassahr](../../lieux/nassahr/nassahr.md).
 
 
 

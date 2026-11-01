@@ -4,14 +4,14 @@ description: Capitale religieuse de Kuniyama
 image: "[[sorashinkai-illustration.png]]"
 localisation:
   - "[[xin-mishu|Xin Mishu]]"
-  - "[[../../../../../lore/geographie/yu-feng|Yu Feng]]"
+  - "[[../../../yu-feng.md|Yu Feng]]"
   - "[[kuniyama|Kuniyama]]"
 tags: [capitale, joueur, lieu, religieux, ville, yu-feng]
 ---
 
 # Sorashinkai
 
-**Sorashinkai** est la capitale religieuse de la province de [Kuniyama](kuniyama.md), dans le [Yu Feng](../../../../../lore/geographie/yu-feng.md).
+**Sorashinkai** est la capitale religieuse de la province de [Kuniyama](kuniyama.md), dans le [Yu Feng](../../../yu-feng.md).
 
 ![sorashinkai-illustration](sorashinkai-illustration.png)
 

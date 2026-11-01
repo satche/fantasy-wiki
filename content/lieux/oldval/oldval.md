@@ -1,6 +1,8 @@
 ---
 title: Oldval
 aliases: [Région des Vallées]
+description: À l'extrême ouest d'Asema, la Cordillère de Fer accueille plateaux alpins, gorges, cavernes et forêts anciennes.
+tags: [lieu, oldval, region]
 ---
 
 # Oldval
@@ -17,15 +19,15 @@ Leurs chevelures présentent une palette colorimétrique aux nuances diversifié
 
 ## Economie
 
-Tout comme leurs voisins de la [région des Glaces](norgaard.md), les Oldvalois exploitent les montagnes de la Cordillère de Fer pour développer un artisanat métallurgique avancé. La présence de volcans et de lacs de lave fournit une abondance de minéraux rares, absents chez leurs voisins du nord.
+Tout comme leurs voisins de la [région des Glaces](../norgaard/norgaard.md), les Oldvalois exploitent les montagnes de la Cordillère de Fer pour développer un artisanat métallurgique avancé. La présence de volcans et de lacs de lave fournit une abondance de minéraux rares, absents chez leurs voisins du nord.
 
-Oldval utilise principalement la [monnaie mat](../economie.md#Monnaie%20mat) pour ses échanges.
+Oldval utilise principalement la [monnaie mat](../../lore/economie.md#Monnaie%20mat) pour ses échanges.
 
 
 
 ## Langue
 
-La langue oldvalienne reprend des racines anglo-saxonnes. Elle est, de ce fait, proche de la [langue des Glaces](norgaard.md#Langue). *Oldval* viendrait de "Vieille Vallée" en dialecte régional.
+La langue oldvalienne reprend des racines anglo-saxonnes. Elle est, de ce fait, proche de la [langue des Glaces](../norgaard/norgaard.md#Langue). *Oldval* viendrait de "Vieille Vallée" en dialecte régional.
 
 ### Vocabulaire
 

@@ -10,7 +10,7 @@ fondations:
 
 # Hestios
 
-Hestios est une divinité de l'agriculture, honorée par les fermiers et les paysans pour la fertilité des champs, la vigueur des troupeaux et la protection des récoltes. Son culte est répandu dans les campagnes, notamment dans la région des plaines de [Verteris](../../geographie/verteris.md), où l'agriculture demeure au cœur de la vie et de l'économie.
+Hestios est une divinité de l'agriculture, honorée par les fermiers et les paysans pour la fertilité des champs, la vigueur des troupeaux et la protection des récoltes. Son culte est répandu dans les campagnes, notamment dans la région des plaines de [Verteris](../../../lieux/verteris/verteris.md), où l'agriculture demeure au cœur de la vie et de l'économie.
 
 ## Représentation
 

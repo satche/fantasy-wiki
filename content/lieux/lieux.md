@@ -43,6 +43,20 @@ views:
     imageAspectRatio: 1.75
     image: note.image
   - type: cards
+    name: Regions
+    filters:
+      and:
+        - file.tags.contains("region")
+    order:
+      - title
+      - description
+    sort:
+      - property: title
+        direction: ASC
+    cardSize: 280
+    imageAspectRatio: 1.75
+    image: note.image
+  - type: cards
     name: Joueurs
     filters:
       and:
@@ -57,7 +71,7 @@ views:
     imageAspectRatio: 1.75
     image: note.image
   - type: table
-    name: Vue d'ensemble
+    name: Liste complète
     filters:
       and:
         - "!file.tags.isEmpty()"

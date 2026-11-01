@@ -4,14 +4,14 @@ description: "Capitale arcanique du royaume d'Altera"
 aliases: [Archceltis]
 image: "[[./celtane-illustration.png]]"
 localisation:
-  - "[Verteris](../../../../lore/geographie/verteris.md)"
+  - "[Verteris](../../verteris.md)"
   - "[Altera](../altera.md)"
 tags: [arcane, lieu, récent, verteris, ville]
 ---
 
 # La Celtane
 
-La Celtane est la capitale arcanique du royaume [Altera](../altera.md), situé à [Verteris](../../../../lore/geographie/verteris.md). C'est un lieu riche pour la recherche des arcanes. Elle est située en-dessous de l'Archceltis, une importante formation d'îles célestes flottant au-dessus de la ville.
+La Celtane est la capitale arcanique du royaume [Altera](../altera.md), situé à [Verteris](../../verteris.md). C'est un lieu riche pour la recherche des arcanes. Elle est située en-dessous de l'Archceltis, une importante formation d'îles célestes flottant au-dessus de la ville.
 
 ![](./celtane-illustration.png)
 

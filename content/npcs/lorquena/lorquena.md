@@ -13,7 +13,7 @@ languages: "Commun, Verterien, Elfique, Nanique"
 level: -1
 localisation:
   - "[[../../lieux/verteris/altera/altera|Altera]]"
-  - "[[../../lore/geographie/verteris|Verteris]]"
+  - "[[../../lieux/verteris/verteris.md|Verteris]]"
 melee:
   - name: book
     desc: "[one-action] +4 [-1/-6] (nonlethal), Damage 1d4 bludgeoning"
@@ -60,7 +60,7 @@ type: Creature
 
 # Lorquena
 
-Lorquéna Domlénar est une archiviste itinérante, travaillant surtout dans l'est de [Verteris](../../lore/geographie/verteris.md).
+Lorquéna Domlénar est une archiviste itinérante, travaillant surtout dans l'est de [Verteris](../../lieux/verteris/verteris.md).
 
 ## Apparence
 

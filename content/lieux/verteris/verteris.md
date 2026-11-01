@@ -2,6 +2,8 @@
 title: Verteris
 aliases:
   - Région des Plaines
+description: Plateaux de plaines d'herbes hautes, de collines douces et de prairies bordées de grands fleuves, au climat tempéré.
+tags: [lieu, region, verteris]
 ---
 
 
@@ -27,7 +29,7 @@ En plus d'un commerce florissant, profitable notamment aux domaines de la recher
 
 ### Monnaie
 
-La région utilise principalement la [monnaie mat](../economie.md#Monnaie%20mat) pour ses échanges. Les pièces étant difficilement falsifiables, Verteris jouit d'un commerce stable. Ses marchands ont la réputation d'être francs et honnêtes. La negotiation se fait peu - parfois lors d'une troc ou d'une vente de seconde main, là où la valeur du bien est plus sujette à la discussion. Même dans ces situations, les échanges sont bienveillants: les superstitions veulent que l'escroquerie attire la malchance.
+La région utilise principalement la [monnaie mat](../../lore/economie.md#Monnaie%20mat) pour ses échanges. Les pièces étant difficilement falsifiables, Verteris jouit d'un commerce stable. Ses marchands ont la réputation d'être francs et honnêtes. La negotiation se fait peu - parfois lors d'une troc ou d'une vente de seconde main, là où la valeur du bien est plus sujette à la discussion. Même dans ces situations, les échanges sont bienveillants: les superstitions veulent que l'escroquerie attire la malchance.
 
 
 

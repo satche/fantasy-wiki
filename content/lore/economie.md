@@ -29,7 +29,7 @@ Au fil de l'expansion des transactions commerciales, de nombreuses régions ont 
 
 ### Monnaie mat
 
-La *monnaie mat* s'est imposée comme devise commerciale principale dans le nord et l'ouest d'Asema; à [Verteris](geographie/verteris.md), [Oldval](geographie/oldval.md) et [Norgaard](geographie/norgaard.md).
+La *monnaie mat* s'est imposée comme devise commerciale principale dans le nord et l'ouest d'Asema; à [Verteris](../lieux/verteris/verteris.md), [Oldval](../lieux/oldval/oldval.md) et [Norgaard](../lieux/norgaard/norgaard.md).
 
 Elle se décline en 4 métaux: 10 pièces de cuivre valent une d'argent, 10 d'argent en valent 1 d'or, et 10 d'or en valent 1 de platine. 
 

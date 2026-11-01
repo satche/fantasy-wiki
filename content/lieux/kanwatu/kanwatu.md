@@ -1,6 +1,8 @@
 ---
 title: Kanwatu
 aliases: [Région du Feu]
+description: Au sud-est d'Asema, de vastes savanes et des plateaux volcaniques aux roches rougeoyantes et terres d'ocre.
+tags: [lieu, kanwatu, region]
 ---
 
 # Kanwatu

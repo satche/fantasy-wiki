@@ -78,7 +78,7 @@ type: Creature
 
 # Shin
 
-Shin Akaze est un tengu, un homme-corbeau originaire du [Yu Feng](../../lore/geographie/yu-feng.md), dans la cité de [Tianshan](../../lieux/yu-feng/zhangkai/tianshan/tianshan.md). Archéologue de sa région, il a découvert une mystérieuse pierre lors d'une fouille qui semble résonner avec la broche en forme de plume léguée par son mentor disparu: Karasumaru. Il a dû précipitamment fuire son pays, car depuis cette trouvaille, des individus le traquent de près.
+Shin Akaze est un tengu, un homme-corbeau originaire du [Yu Feng](../../lieux/yu-feng/yu-feng.md), dans la cité de [Tianshan](../../lieux/yu-feng/zhangkai/tianshan/tianshan.md). Archéologue de sa région, il a découvert une mystérieuse pierre lors d'une fouille qui semble résonner avec la broche en forme de plume léguée par son mentor disparu: Karasumaru. Il a dû précipitamment fuire son pays, car depuis cette trouvaille, des individus le traquent de près.
 
 ![308](shin-portrait.png)
 

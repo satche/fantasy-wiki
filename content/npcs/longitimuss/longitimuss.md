@@ -5,7 +5,7 @@ image: "[[./longitimuss-portrait.png]]"
 localisation:
   - "[[../../lieux/verteris/altera/celtane/celtane|La Celtane]]"
   - "[[../../lieux/verteris/altera/altera|Altera]]"
-  - "[[../../lore/geographie/verteris|Verteris]]"
+  - "[[../../lieux/verteris/verteris.md|Verteris]]"
 tags: [arcane, humain, npc, récent, verteris]
 ---
 

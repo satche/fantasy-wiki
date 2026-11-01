@@ -89,7 +89,7 @@ type: Creature
 
 # Nataniel
 
-Nataniel Clerive est un jeune iliari issu de la [Vallée du Sel](../../lieux/verteris/carcelie/vallee-du-sel/vallee-du-sel.md), province située au sud de [Verteris](../../lore/geographie/verteris.md), dams le royaume de [Carcelie](../../lieux/verteris/carcelie/carcelie.md).
+Nataniel Clerive est un jeune iliari issu de la [Vallée du Sel](../../lieux/verteris/carcelie/vallee-du-sel/vallee-du-sel.md), province située au sud de [Verteris](../../lieux/verteris/verteris.md), dams le royaume de [Carcelie](../../lieux/verteris/carcelie/carcelie.md).
 
 
 ![343](./nataniel-portrait.png)

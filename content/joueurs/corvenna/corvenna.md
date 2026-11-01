@@ -72,7 +72,7 @@ type: Creature
 
 # Corvenna
 
-Covenna Amberlyne est une jeune gnome de la province de [Kuniyama](../../lieux/yu-feng/xin-mishu/kuniyama/kuniyama.md), une région montagneuse située dans le [Yu Feng](../../lore/geographie/yu-feng.md), à la frontière du [Nassahr](../../lore/geographie/nassahr.md). Elle est accompagnée de Reflet, un serpent à dos-de-verre aux écailles transparentes.
+Covenna Amberlyne est une jeune gnome de la province de [Kuniyama](../../lieux/yu-feng/xin-mishu/kuniyama/kuniyama.md), une région montagneuse située dans le [Yu Feng](../../lieux/yu-feng/yu-feng.md), à la frontière du [Nassahr](../../lieux/nassahr/nassahr.md). Elle est accompagnée de Reflet, un serpent à dos-de-verre aux écailles transparentes.
 
 
 

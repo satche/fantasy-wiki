@@ -1,6 +1,8 @@
 ---
 title: Yu Feng
 aliases: [Région du Vent]
+description: Région balayée par les vents, située à l'extrême est d'Asema.
+tags: [lieu, region, yu-feng]
 ---
 
 # Yu Feng

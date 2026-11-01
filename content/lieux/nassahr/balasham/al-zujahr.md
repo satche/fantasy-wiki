@@ -7,7 +7,7 @@ aliases:
 image: "[[al-zujahr-illustration.png]]"
 localisation:
   - "[Balasham](balasham.md)"
-  - "[Nassahr](../../../lore/geographie/nassahr.md)"
+  - "[Nassahr](../nassahr.md)"
 tags:
   - cité
   - joueur
@@ -17,7 +17,7 @@ tags:
 
 # Al-Zujahr
 
-La cité-sanctuaire d'Al-Zujahr est nichée au cœur des étendues calcinées et des plateaux rocheux du [Balasham](balasham.md), surplombant le nord du [Nassahr](../../../lore/geographie/nassahr.md). Érigée dans une gorge majestueuse où jaillissent des éperons d'obsidienne noire titanesques, elle accueille les voyageurs, marchands et nomades du désert dans ses ruelles troglodytes et ses terrasses suspendues.
+La cité-sanctuaire d'Al-Zujahr est nichée au cœur des étendues calcinées et des plateaux rocheux du [Balasham](balasham.md), surplombant le nord du [Nassahr](../nassahr.md). Érigée dans une gorge majestueuse où jaillissent des éperons d'obsidienne noire titanesques, elle accueille les voyageurs, marchands et nomades du désert dans ses ruelles troglodytes et ses terrasses suspendues.
 
 
 

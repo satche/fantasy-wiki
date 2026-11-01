@@ -5,15 +5,15 @@ aliases: [Terrasse des Brumes]
 image: "[[./treskai-illustration.png]]"
 localisation:
   - "[[../catenaris|Caténaris]]"
-  - "[[../../../../../lore/geographie/verteris|Verteris]]"
+  - "[[../../../verteris.md|Verteris]]"
 tags: [joueur, lieu, verteris, ville]
 ---
 
 # Treskaï
 
-Treskaï est un bourg de la région de [Caténaris](../catenaris.md), à [Verteris](../../../../../lore/geographie/verteris.md). Surnommé la **Terrasse des Brumes**, il entretient le passage de la Catena et accueille les voyageurs qui traversent la région d'ouest en est.  
+Treskaï est un bourg de la région de [Caténaris](../catenaris.md), à [Verteris](../../../verteris.md). Surnommé la **Terrasse des Brumes**, il entretient le passage de la Catena et accueille les voyageurs qui traversent la région d'ouest en est.  
 
-L'influence de la culture [yu-fengienne](../../../../../lore/geographie/yu-feng.md) peut se ressentir dans les rues et chez les habitants.
+L'influence de la culture [yu-fengienne](../../../../yu-feng/yu-feng.md) peut se ressentir dans les rues et chez les habitants.
 
 
 

@@ -3,7 +3,7 @@ title: Acerflot
 description: Village Alterien situé près d'un lac où lévite une parcelle de terre accueillant un érable
 image: "[[./acerflot-illustration.png]]"
 localisation:
-  - "[Verteris](../../../../lore/geographie/verteris.md)"
+  - "[Verteris](../../verteris.md)"
   - "[Altera](../altera.md)"
 tags:
   - lieu

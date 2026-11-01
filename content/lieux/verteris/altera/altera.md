@@ -2,13 +2,13 @@
 title: Altera
 description: Royaume situé au nord-est de Verteris, connu pour ses recherches dans le domaine des arcanes
 image: "[[altera-map.jpeg]]"
-localisation: "[Verteris](../../../lore/geographie/verteris.md)"
+localisation: "[Verteris](../verteris.md)"
 tags: [lieu, récent, royaume, verteris]
 ---
 
 # Altera
 
-Le royaume d'Altera siège au nord-est de [Verteris](../../../lore/geographie/verteris.md), étendu jusqu'aux côtes orientales de la région. Son territoire est situé sur un plateau d'altitude moyenne. Sa capitale arcanique, [La Celtane](./celtane/celtane.md), domine le centre du territoire, tandis que sa façade maritime lui assure un rôle commercial important.
+Le royaume d'Altera siège au nord-est de [Verteris](../verteris.md), étendu jusqu'aux côtes orientales de la région. Son territoire est situé sur un plateau d'altitude moyenne. Sa capitale arcanique, [La Celtane](./celtane/celtane.md), domine le centre du territoire, tandis que sa façade maritime lui assure un rôle commercial important.
 
 ![](./altera-map.jpeg)
 
@@ -28,7 +28,7 @@ Le royaume d'Altera siège au nord-est de [Verteris](../../../lore/geographie/ve
 
 | Nom                                              | Localisation |
 | ------------------------------------------------ | ------------ |
-| [Norgaard](../../../lore/geographie/norgaard.md) | Ouest        |
+| [Norgaard](../../norgaard/norgaard.md) | Ouest        |
 | [Traverse](../traverse/traverse.md)              | Sud          |
 
 ### Lieux notables

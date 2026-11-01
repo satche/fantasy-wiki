@@ -1,6 +1,8 @@
 ---
 title: Norgaard
 aliases: [Terres des Glaces]
+description: Au nord-ouest d'Asema, dominé par les Neiges Éternelles, un ensemble de chaînes montagneuses et de glaciers au climat extrême.
+tags: [lieu, norgaard, region]
 ---
 
 # Norgaard
@@ -21,7 +23,7 @@ Leur pilosité est marquée et les hommes arborent de longues barbes fournies. L
 
 Les montagnes des Neiges Éternelles sont riches en minerai. Les conditions en haute altitude favorisent la formation de gisements uniques. Bien que difficile d'accès, elles ont permis aux Norgaardiens de développer un exceptionnel artisanat du métal et des gemmes.
 
-Norgaard utilise la [monnaie mat](../economie.md#Monnaie%20mat) pour ses échanges.
+Norgaard utilise la [monnaie mat](../../lore/economie.md#Monnaie%20mat) pour ses échanges.
 
 
 

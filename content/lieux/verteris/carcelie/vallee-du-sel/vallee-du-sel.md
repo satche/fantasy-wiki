@@ -5,13 +5,13 @@ aliases: [Dernier Refuge, Iliari, Iris du Monde]
 image: "[[./vallee-du-sel-illustration.png]]"
 localisation:
   - "[Carcelie](../carcelie.md)"
-  - "[Verteris](../../../../lore/geographie/verteris.md)"
+  - "[Verteris](../../verteris.md)"
 tags: [joueur, lieu, province, région, verteris]
 ---
 
 # La Vallée du Sel
 
-La Vallée du Sel, également appelée *Iliari*, est une province marécageuse située au sud de [Verteris](../../../../lore/geographie/verteris.md), dans le royaume de [Carcelie](../carcelie.md). Située entre les [Aiguilles de Brume](../aiguilles-brume.md) et un réseau dense de mangroves, la région s'est partiellement isolée du reste du royaume.
+La Vallée du Sel, également appelée *Iliari*, est une province marécageuse située au sud de [Verteris](../../verteris.md), dans le royaume de [Carcelie](../carcelie.md). Située entre les [Aiguilles de Brume](../aiguilles-brume.md) et un réseau dense de mangroves, la région s'est partiellement isolée du reste du royaume.
 
 ![vallee-du-sel](./vallee-du-sel.mp4)
 

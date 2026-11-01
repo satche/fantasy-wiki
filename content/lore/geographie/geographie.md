@@ -7,15 +7,15 @@ aliases: [Régions]
 
 Au début de l'[Âge des Arcanes](../histoire/05.age-des-arcanes.md), Asema se sont divisées en sept grands continents appelés *régions*. Ces dernières sont communément nommées en fonction de leur environnement et de leur biome. Elles sont composées de plusieurs pays, qui partagent entre eux quelques similarités culturelles, sans pour autant les unirs politiquement.
 
-| Nom officiel                       | Nom commun          | Localisation  | Equivalence         |
-| ---------------------------------- | ------------------- | ------------- | ------------------- |
-| [Norgaard](./norgaard.md) | Régions des Glaces  | Nord-Ouest    | Norois / Scandinave |
-| [Oldval](./oldval.md)     | Régions des Vallées | Extrême-Ouest | Anglo-saxon         |
-| [Verteris](./verteris.md) | Régions des Plaines | Centre-Ouest  | Latin               |
-| [Waikana](./waikana.md)   | Régions de l'Eau    | Centre-Sud    | Polynésien          |
-| [Nassahr](./nassahr.md)   | Régions du Sable    | Centre-Est    | Arabe               |
-| [Yu Feng](./yu-feng.md)   | Régions du Vent     | Extrême-Est   | Asiatique           |
-| [Kanwatu](./kanwatu.md)   | Régions du Feu      | Sud-Est       | Africain            |
+| Nom officiel                                 | Nom commun          | Localisation  | Equivalence         |
+| -------------------------------------------- | ------------------- | ------------- | ------------------- |
+| [Norgaard](../../lieux/norgaard/norgaard.md) | Régions des Glaces  | Nord-Ouest    | Norois / Scandinave |
+| [Oldval](../../lieux/oldval/oldval.md)       | Régions des Vallées | Extrême-Ouest | Anglo-saxon         |
+| [Verteris](../../lieux/verteris/verteris.md) | Régions des Plaines | Centre-Ouest  | Latin               |
+| [Waikana](../../lieux/waikana/waikana.md)    | Régions de l'Eau    | Centre-Sud    | Polynésien          |
+| [Nassahr](../../lieux/nassahr/nassahr.md)    | Régions du Sable    | Centre-Est    | Arabe               |
+| [Yu Feng](../../lieux/yu-feng/yu-feng.md)    | Régions du Vent     | Extrême-Est   | Asiatique           |
+| [Kanwatu](../../lieux/kanwatu/kanwatu.md)    | Régions du Feu      | Sud-Est       | Africain            |
 
 ![](./political-map.jpeg)
 

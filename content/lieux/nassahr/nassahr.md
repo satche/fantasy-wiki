@@ -1,6 +1,8 @@
 ---
 title: Nassahr
 aliases: [Région des Sables]
+description: Vaste territoire aux biomes arides et désertiques dominants, surplombé de plateaux rocheux chauffés par le soleil.
+tags: [lieu, nassahr, region]
 ---
 
 # Nassahr
